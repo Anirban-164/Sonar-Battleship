@@ -69,6 +69,7 @@ class Ship(models.Model):
     class Meta:
         db_table = 'game_ship'
         managed = False
+        ordering = ['-size', 'id']
 
     def __str__(self):
         return f"({self.player.name})"
